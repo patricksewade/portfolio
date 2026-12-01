@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "generated_from": "cv-forge/data/master_profile.json",
+  "profile": {
+    "full_name": "Ernest Patrick SEWADE",
+    "page_title": "Portfolio d'Ernest Patrick SEWADE | Développeur Web Backend PHP / Symfony",
+    "meta_description": "Portfolio d'Ernest Patrick SEWADE, Développeur Web Backend PHP / Symfony.",
+    "role_prefix": "Développeur Web Backend",
+    "summary": "Développeur web PHP / Symfony diplômé Bac+5 (Architecte Digital & Web), je conçois des applications métier, des APIs REST et des modules ERP utilisés par plus de 80 collaborateurs. Je m'appuie sur Doctrine ORM, Docker, PHPUnit, PHPStan niveau 8 et des revues assistées par IA pour livrer du code fiable en production.",
+    "availability": "Disponible immédiatement · CDI",
+    "cv_asset": "docs/CV_Ernest_Patrick_SEWADE.pdf",
+    "links": {
+      "github": "https://github.com/patricksewade",
+      "linkedin": "https://linkedin.com/in/ernest-patrick-sewade"
+    }
+  },
+  "kpis": [
+    {
+      "value": "8+",
+      "label_line_1": "Années",
+      "label_line_2": "d'exp. PHP",
+      "tone": "brand"
+    },
+    {
+      "value": "80+",
+      "label_line_1": "Utilisateurs",
+      "label_line_2": "ERP & SI",
+      "tone": "accent"
+    }
+  ],
+  "skills": {
+    "Backend & Frameworks": [
+      "PHP 8.3+",
+      "Symfony (6.4 / 7)",
+      "APIs REST / OpenAPI (Swagger)",
+      "API Platform",
+      "Symfony Messenger (Asynchrone)",
+      "Dolibarr (ERP / CRM)"
+    ],
+    "Architecture & Conception": [
+      "Architecture Hexagonale",
+      "Clean Architecture",
+      "Architecture MVC",
+      "Principes SOLID",
+      "Modernisation Legacy / Migration Symfony"
+    ],
+    "Données & ORM": [
+      "MySQL",
+      "PostgreSQL",
+      "MariaDB",
+      "Doctrine ORM (Migrations, DQL)",
+      "Redis (Cache & Sessions)",
+      "Modélisation relationnelle (MCD)"
+    ],
+    "Qualité & Sécurité": [
+      "PHPUnit",
+      "PHPStan (Niveau 8)",
+      "PHP-CS-Fixer",
+      "Rector",
+      "Sécurité OWASP",
+      "Contrôle d'accès (RBAC)",
+      "Voters Symfony"
+    ],
+    "DevOps & Outillage": [
+      "Docker & Docker Compose",
+      "CI/CD (GitLab CI, GitHub Actions)",
+      "Git",
+      "Composer",
+      "Linux / Bash",
+      "Xdebug"
+    ],
+    "Frontend & UI": [
+      "Twig",
+      "Tailwind CSS",
+      "JavaScript (ES6+)",
+      "Symfony UX (Stimulus, Turbo)",
+      "HTML5 / CSS3"
+    ],
+    "IA & Méthodes": [
+      "Model Context Protocol (MCP)",
+      "Audit, tests & revues de code assistés par IA",
+      "Agile / Scrum",
+      "Clean Code",
+      "Code Reviews & Standards PSR / PER-CS"
+    ]
+  },
+  "experiences": [
+    {
+      "title": "Concepteur & Développeur Web (PHP / Symfony)",
+      "company": "Kalagane · Ingénierie Web & Conseil",
+      "period": "Sept. 2020 - Août 2024 (4 ans)",
+      "location": "Cotonou, Bénin & Remote (France / International)",
+      "description": "Conception et maintenance d'applications métier, de portails web et d'un progiciel de caisse multi-clients.\n• Progiciel POS & facturation : Migration en architecture hexagonale sous Symfony 7 / PHP 8 (50k+ lignes, 150+ transactions/jour) avec facturation fiscale certifiée et gestion de licences.\n• Outils métier & GED : Développement d'applicatifs PHP/MySQL (gestion documentaire de 552 fichiers PHP, commandes, RH, génération PDF).\n• Portails web & sécurité : Déploiement de plateformes publiques et e-learning, maintenance client en France (Symbiosisbb.com), audit de sécurité OWASP (AFX54 SAS, Paris) et CI/CD GitHub Actions.",
+      "stack": "PHP 8.3, Symfony 7, Doctrine ORM, MySQL 8.0, PostgreSQL, Docker, GitHub Actions, PHPUnit, PHPStan niv. 8, Sécurité OWASP"
+    },
+    {
+      "title": "Développeur PHP / Référent Technique",
+      "company": "LogiSoft Solutions / MAPCOM Technologies",
+      "period": "Févr. 2016 - Sept. 2020 (4 ans et 7 mois)",
+      "location": "Cotonou, Bénin",
+      "description": "Développement de solutions métier et encadrement technique au sein d'une ESN éditrice de logiciels.\n• Modules ERP & SI interne : Conception et évolution de modules Dolibarr et d'applicatifs PHP/MySQL (stocks, facturation, paie, RH, flotte) utilisés par 80+ collaborateurs sur 5 filiales.\n• Registre national .tg : Conception en PHP MVC custom (protocole EPP) et exploitation en haute disponibilité de la plateforme des noms de domaine .tg pour le régulateur télécom.\n• Encadrement & qualité : Encadrement de 5 développeurs stagiaires, coordination de 20 techniciens support/réseau/système, revues PSR/Git et développement de portails métiers (dont Promade France).",
+      "stack": "PHP, Symfony, Dolibarr, MySQL, MariaDB, PostgreSQL, Redis, Docker, GitLab CI, PHPUnit, PHPStan"
+    },
+    {
+      "title": "Développeur Web (Stages cumulés)",
+      "company": "Educafinance · Altelis · Symbiosisbb.com · LogiSoft Solutions",
+      "period": "Avril 2013 - Févr. 2016 (19 mois cumulés)",
+      "location": "Paris, France (13 mois) & Cotonou, Bénin (6 mois)",
+      "description": "Quatre stages en développement PHP/MySQL entre fintech, agence web, santé et ESN.\n• Educafinance (Paris, incubateur HEC, 8 mois) : Automatisation du back-office de courtage en prêt étudiant (PHP MVC, Doctrine, MySQL) et espace de suivi.\n• Altelis & Symbiosisbb.com (Paris, 5 mois) : Intégration HTML5/CSS3, maintenance sous CakePHP (~100 interventions hôtellerie) et conception WordPress.\n• LogiSoft Solutions (Cotonou, 6 mois) : Développement d'applications PHP MVC/MySQL, premiers modules ERP et portails WordPress.",
+      "stack": "PHP, Architecture MVC, Doctrine, CakePHP, MySQL, WordPress, HTML5, CSS3, JavaScript"
+    }
+  ],
+  "educations": [
+    {
+      "degree": "Bac+5 : Architecte Digital & Web",
+      "specialty": "Titre RNCP Niveau 7 « Expert en Stratégie et Transformation Digitale »",
+      "school": "Digital School of Paris (IEF2I)",
+      "location": "Vincennes, France",
+      "period": "Oct. 2024 - Déc. 2025"
+    },
+    {
+      "degree": "Bac+3 : DEESWEB (Développement & Technologies Web)",
+      "specialty": "Développement & Technologies Web",
+      "school": "OiiO Formation / FEDE",
+      "location": "Paris, France",
+      "period": "2013 - 2014"
+    },
+    {
+      "degree": "Bac+2 : DUT Services et Réseaux de Communication",
+      "specialty": "Services et Réseaux de Communication (120 ECTS)",
+      "school": "IUT de Cergy-Pontoise",
+      "location": "Sarcelles, France",
+      "period": "2011 - 2013"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "PHP (8.5)",
+      "issuer": "Dyma",
+      "duration": "32 heures",
+      "date": "24 mai 2026",
+      "icon": "php",
+      "url": "docs/certifications/Certificat_PHP_Dyma.pdf"
+    },
+    {
+      "title": "Git (2.51)",
+      "issuer": "Dyma",
+      "duration": "9 heures",
+      "date": "11 juin 2026",
+      "icon": "git",
+      "url": "docs/certifications/Certificat_Git_Dyma.pdf"
+    },
+    {
+      "title": "HTML & CSS (5 / 3)",
+      "issuer": "Dyma",
+      "duration": "46 heures",
+      "date": "26 mai 2026",
+      "icon": "html5",
+      "url": "docs/certifications/Certificat_HTML_CSS_Dyma.pdf"
+    }
+  ]
+}
