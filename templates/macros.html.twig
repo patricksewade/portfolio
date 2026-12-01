@@ -103,9 +103,11 @@
                     <h3 class="text-xl font-bold text-slate-900">
                         {{ edu.degree|escape }}
                     </h3>
-                    <div class="text-brand font-bold mt-1 mb-4 text-base">
-                        {{ edu.specialty|escape }}
-                    </div>
+                    {% if edu.specialty %}
+                        <div class="text-brand font-bold mt-1 mb-4 text-base">
+                            {{ edu.specialty|escape }}
+                        </div>
+                    {% endif %}
 
                     <div class="text-sm text-slate-500 font-medium flex items-center pt-4 border-t border-slate-50">
                         <svg class="w-4 h-4 mr-2 text-slate-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
